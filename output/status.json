@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 15:27:41",
+  "updated_at": "2026-12-21 02:06:52",
   "repo": "ssy151/AI",
   "sources": [
     {
@@ -158,9 +158,9 @@
     "dup_sites": 333,
     "dropped_local": 10,
     "dropped_empty": 8,
-    "csp_sites": 1294,
-    "maccms_sites": 292,
+    "csp_sites": 1295,
+    "maccms_sites": 291,
     "type4_sites": 3,
-    "sites_with_jar": 1287
+    "sites_with_jar": 1288
   }
 }
