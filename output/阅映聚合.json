@@ -36,7 +36,7 @@
     "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
     "studentlive.migucloud.com=base-v4v6-miguvideo.e.cdn.chinamobile.com"
   ],
-  "warningText": "阅映精选版：从 1256 个聚合站点中筛出 892 个影视点播源（采集站 69、网页站 10、jar 影视源 813），按订阅轮转，全集导入阅映",
+  "warningText": "阅映精选版：从 1274 个聚合站点中筛出 909 个影视点播源（采集站 69、网页站 10、jar 影视源 830），按订阅轮转，全集导入阅映",
   "spider": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎",
   "sites": [
     {
@@ -1840,13 +1840,15 @@
       "spider": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar"
     },
     {
-      "name": "🚀┃韩剧┃秒播",
-      "key": "Hxq",
+      "name": "🔥┃短剧┃推荐",
+      "key": "Hgdh",
       "type": 3,
-      "api": "csp_HxqAmns",
+      "api": "csp_HgdhAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
+      "genre": "shortdrama",
+      "ext": "https://jijietvbox.lol/tv/Hgdh",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -1871,16 +1873,15 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_sikv4k",
-      "name": "初忆┃4K影视",
+      "name": "韩剧影视",
+      "key": "Hxq",
       "type": 3,
-      "api": "csp_SiKv4K",
-      "group": "4K",
+      "api": "csp_HxqAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "厂长",
@@ -2046,8 +2047,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "csp_SeedHub",
@@ -2062,15 +2063,13 @@
       "spider": "https://agit.ai/guot54/ygbh/raw/branch/master/JAR/83.jar"
     },
     {
-      "name": "🔥┃短剧┃推荐",
-      "key": "Hgdh",
+      "name": "💎┃观影┃4 K",
+      "key": "Gying",
       "type": 3,
-      "api": "csp_HgdhAmns",
+      "api": "csp_GyingAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0,
-      "genre": "shortdrama",
-      "ext": "https://jijietvbox.lol/tv/Hgdh",
+      "changeable": 1,
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -2088,11 +2087,11 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_hanjutv",
-      "name": "初忆┃韩剧TV",
+      "key": "cy_sikv4k",
+      "name": "初忆┃4K影视",
       "type": 3,
-      "api": "csp_HanJuTV",
-      "group": "影视",
+      "api": "csp_SiKv4K",
+      "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2245,8 +2244,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "七新",
@@ -2261,14 +2260,13 @@
       "spider": "http://rihou.vip:88/hccx/HeChengChaXiu.jar"
     },
     {
-      "name": "📽️┃盒马┃短剧",
-      "key": "Hema",
+      "name": "🐱┃嗷嗚┃动漫",
+      "key": "DMlmm",
       "type": 3,
-      "api": "csp_HemaAmns",
+      "api": "csp_DMlmmAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -2287,11 +2285,11 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_yingtan",
-      "name": "初忆┃影探4K",
+      "key": "cy_hanjutv",
+      "name": "初忆┃韩剧TV",
       "type": 3,
-      "api": "csp_Yingtan",
-      "group": "4K",
+      "api": "csp_HanJuTV",
+      "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2438,8 +2436,8 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "奈飞中文",
@@ -2454,14 +2452,13 @@
       "spider": "http://qrh.yimkj.cn/ym/lib/ttkx.jar;md5;c253e1930a210fa5141e5418f1f90949"
     },
     {
-      "name": "📽️┃拜拜┃短剧",
-      "key": "Bddj",
+      "name": "🐱┃新帆┃动漫",
+      "key": "DMxifan",
       "type": 3,
-      "api": "csp_BddjAmns",
+      "api": "csp_DMxifanAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -2484,11 +2481,11 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_bdys",
-      "name": "初忆┃BD影视",
+      "key": "cy_yingtan",
+      "name": "初忆┃影探4K",
       "type": 3,
-      "api": "csp_BDYS",
-      "group": "影视",
+      "api": "csp_Yingtan",
+      "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -2641,8 +2638,8 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "玩我哥哥",
@@ -2657,14 +2654,13 @@
       "spider": "http://rihou.vip:55/lib/ttkx.jar;md5;c253e1930a210fa5141e5418f1f90949"
     },
     {
-      "name": "📽️┃围观┃短剧",
-      "key": "Wgdj",
+      "name": "🐱┃牛来┃动漫",
+      "key": "DMox",
       "type": 3,
-      "api": "csp_WgdjAmns",
+      "api": "csp_DMoxAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -2694,10 +2690,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_qiyou",
-      "name": "初忆┃奇优影院",
+      "key": "cy_bdys",
+      "name": "初忆┃BD影视",
       "type": 3,
-      "api": "csp_Qiyou",
+      "api": "csp_BDYS",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -2850,8 +2846,8 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "玩偶哥哥",
@@ -2866,14 +2862,13 @@
       "spider": "http://rihou.vip:55/lib/ttkx.jar;md5;c253e1930a210fa5141e5418f1f90949"
     },
     {
-      "name": "📽️┃喵喵┃短剧",
-      "key": "Qmdj",
+      "name": "🐱┃贝斯┃动漫",
+      "key": "DMbus",
       "type": 3,
-      "api": "csp_QmdjAmns",
+      "api": "csp_DMbusAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -2903,10 +2898,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_didahd",
-      "name": "初忆┃嘀嗒影视",
+      "key": "cy_qiyou",
+      "name": "初忆┃奇优影院",
       "type": 3,
-      "api": "csp_Didahd",
+      "api": "csp_Qiyou",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3048,8 +3043,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "玩偶运输车",
@@ -3064,14 +3059,13 @@
       "spider": "http://rihou.vip:55/lib/ttkx.jar;md5;c253e1930a210fa5141e5418f1f90949"
     },
     {
-      "name": "📽️┃星星┃短剧",
-      "key": "Xydj",
+      "name": "🐱┃冬瓜┃动漫",
+      "key": "DMxigua",
       "type": 3,
-      "api": "csp_XydjAmns",
+      "api": "csp_DMxiguaAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -3098,10 +3092,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_jisuzhuiju",
-      "name": "初忆┃极速追剧",
+      "key": "cy_didahd",
+      "name": "初忆┃嘀嗒影视",
       "type": 3,
-      "api": "csp_JiSuZhuiJu",
+      "api": "csp_Didahd",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3261,8 +3255,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "一起看 ",
@@ -3276,10 +3270,10 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "💎┃观影┃4 K",
-      "key": "Gying",
+      "name": "🐱┃魔都┃动漫",
+      "key": "DMmodu",
       "type": 3,
-      "api": "csp_GyingAmns",
+      "api": "csp_DMmoduAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -3297,10 +3291,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_dushe",
-      "name": "初忆┃毒舌电影",
+      "key": "cy_jisuzhuiju",
+      "name": "初忆┃极速追剧",
       "type": 3,
-      "api": "csp_DuShe",
+      "api": "csp_JiSuZhuiJu",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3442,8 +3436,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "央视经典",
@@ -3458,13 +3452,14 @@
       "spider": "http://rihou.vip:88/hccx/HeChengChaXiu.jar"
     },
     {
-      "name": "🐱┃嗷嗚┃动漫",
-      "key": "DMlmm",
+      "name": "🛸┃厂长┃蓝光",
+      "key": "Czzy",
       "type": 3,
-      "api": "csp_DMlmmAmns",
+      "api": "csp_CzzyAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/Czzy",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -3479,10 +3474,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_hellosht",
-      "name": "初忆┃K1影院",
+      "key": "cy_dushe",
+      "name": "初忆┃毒舌电影",
       "type": 3,
-      "api": "csp_Hellosht",
+      "api": "csp_DuShe",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3623,13 +3618,14 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🐱┃新帆┃动漫",
-      "key": "DMxifan",
+      "name": "🍿┃橘汁┃4 K",
+      "key": "AppPtbJuzhi",
       "type": 3,
-      "api": "csp_DMxifanAmns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/Juzhi",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -3643,10 +3639,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_y5",
-      "name": "初忆┃Y5影院",
+      "key": "cy_hellosht",
+      "name": "初忆┃K1影院",
       "type": 3,
-      "api": "csp_Y5",
+      "api": "csp_Hellosht",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3785,10 +3781,10 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🐱┃牛来┃动漫",
-      "key": "DMox",
+      "name": "🍿┃梦栖┃4 K",
+      "key": "AppMq",
       "type": 3,
-      "api": "csp_DMoxAmns",
+      "api": "csp_AppMqAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -3810,10 +3806,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_dsx",
-      "name": "初忆┃大师兄影视",
+      "key": "cy_y5",
+      "name": "初忆┃Y5影院",
       "type": 3,
-      "api": "csp_DsxApp",
+      "api": "csp_Y5",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -3990,13 +3986,14 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🐱┃贝斯┃动漫",
-      "key": "DMbus",
+      "name": "📦┃师兄┃APP",
+      "key": "AppV7Dsx",
       "type": 3,
-      "api": "csp_DMbusAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/AppV7Dsx",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -4011,10 +4008,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_daishu",
-      "name": "初忆┃袋鼠影视",
+      "key": "cy_dsx",
+      "name": "初忆┃大师兄影视",
       "type": 3,
-      "api": "csp_DaiShu",
+      "api": "csp_DsxApp",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -4173,13 +4170,14 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🐱┃冬瓜┃动漫",
-      "key": "DMxigua",
+      "name": "📦┃浮舟┃APP",
+      "key": "AppV7Fz",
       "type": 3,
-      "api": "csp_DMxiguaAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/AppV7Fz",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
@@ -4195,10 +4193,10 @@
       "jar": "https://cnb.cool/fish2035/pg/-/git/raw/main/pg.jar"
     },
     {
-      "key": "cy_moviehunter",
-      "name": "初忆┃电影猎手",
+      "key": "cy_daishu",
+      "name": "初忆┃袋鼠影视",
       "type": 3,
-      "api": "csp_MovieHunter",
+      "api": "csp_DaiShu",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -4352,21 +4350,22 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🐱┃魔都┃动漫",
-      "key": "DMmodu",
+      "name": "📦┃星野┃APP",
+      "key": "AppV7Xy",
       "type": 3,
-      "api": "csp_DMmoduAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/AppV7Xy",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_duoduo",
-      "name": "初忆┃多多影视",
+      "key": "cy_moviehunter",
+      "name": "初忆┃电影猎手",
       "type": 3,
-      "api": "csp_DuoDuo",
+      "api": "csp_MovieHunter",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -4520,22 +4519,22 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🛸┃厂长┃蓝光",
-      "key": "Czzy",
+      "name": "📦┃织锦┃APP",
+      "key": "AppV7Zjdr",
       "type": 3,
-      "api": "csp_CzzyAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Czzy",
+      "ext": "https://jijietvbox.lol/tv/AppV7Zjdr",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_gz",
-      "name": "初忆┃瓜子影视",
+      "key": "cy_duoduo",
+      "name": "初忆┃多多影视",
       "type": 3,
-      "api": "csp_GZ",
+      "api": "csp_DuoDuo",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -4698,22 +4697,22 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "🍿┃橘汁┃4 K",
-      "key": "AppPtbJuzhi",
+      "name": "📦┃玄珠┃APP",
+      "key": "AppV7Xyz",
       "type": 3,
-      "api": "csp_AppPtbAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Juzhi",
+      "ext": "https://jijietvbox.lol/tv/AppV7Xyz",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_huayi",
-      "name": "初忆┃华谊影视",
+      "key": "cy_gz",
+      "name": "初忆┃瓜子影视",
       "type": 3,
-      "api": "csp_HuaYi",
+      "api": "csp_GZ",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -4865,21 +4864,22 @@
       "spider": "https://github.moeyy.xyz/raw.githubusercontent.com/CandyMuj/ResourceInterface/main/TVBox/candymuj.jar;md5;64690215b0987464819e01f94be0251c"
     },
     {
-      "name": "🍿┃梦栖┃4 K",
-      "key": "AppMq",
+      "name": "📦┃衔梦┃APP",
+      "key": "AppV7Xnm",
       "type": 3,
-      "api": "csp_AppMqAmns",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/AppV7Xnm",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_jianpian",
-      "name": "初忆┃荐片影视",
+      "key": "cy_huayi",
+      "name": "初忆┃华谊影视",
       "type": 3,
-      "api": "csp_JianPian",
+      "api": "csp_HuaYi",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5038,22 +5038,22 @@
       "spider": "https://jihulab.com/xiaohutx/meisha/-/raw/main/1.jar;md5;bb155c3f0133bbce4756ad52003f5968"
     },
     {
-      "name": "📦┃师兄┃APP",
-      "key": "AppV7Dsx",
+      "name": "📦┃鸣泉┃APP",
+      "key": "AppV7Mtq",
       "type": 3,
       "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Dsx",
+      "ext": "https://jijietvbox.lol/tv/AppV7Mtq",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_jbd",
-      "name": "初忆┃金牌影视",
+      "key": "cy_jianpian",
+      "name": "初忆┃荐片影视",
       "type": 3,
-      "api": "csp_JBD",
+      "api": "csp_JianPian",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5189,22 +5189,22 @@
       "spider": "https://jihulab.com/xiaohutx/meisha/-/raw/main/1.jar"
     },
     {
-      "name": "📦┃浮舟┃APP",
-      "key": "AppV7Fz",
+      "name": "📦┃琳琅┃APP",
+      "key": "AppV7Llq",
       "type": 3,
       "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Fz",
+      "ext": "https://jijietvbox.lol/tv/AppV7Llq",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_juzhi",
-      "name": "初忆┃橘汁影视",
+      "key": "cy_jbd",
+      "name": "初忆┃金牌影视",
       "type": 3,
-      "api": "csp_JuZhi",
+      "api": "csp_JBD",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5346,22 +5346,22 @@
       "spider": "http://tv.nxog.top/m/jar.php?id=ou;md5;59a98ed1869e26027a3ff8d6070003f8"
     },
     {
-      "name": "📦┃星野┃APP",
-      "key": "AppV7Xy",
+      "name": "📦┃衔石┃APP",
+      "key": "AppV7Xsz",
       "type": 3,
       "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Xy",
+      "ext": "https://jijietvbox.lol/tv/AppV7Xsz",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_nongmin",
-      "name": "初忆┃农民影视",
+      "key": "cy_juzhi",
+      "name": "初忆┃橘汁影视",
       "type": 3,
-      "api": "csp_NongMin",
+      "api": "csp_JuZhi",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5515,22 +5515,22 @@
       "spider": "http://xiaohu.xzam.cn/jar/1.jar;md5;6120d08f4eb1edce507bfcd1b339c482"
     },
     {
-      "name": "📦┃织锦┃APP",
-      "key": "AppV7Zjdr",
+      "name": "📦┃星海┃APP",
+      "key": "AppV7Xhr",
       "type": 3,
       "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Zjdr",
+      "ext": "https://jijietvbox.lol/tv/AppV7Xhr",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_tegou",
-      "name": "初忆┃特狗影视",
+      "key": "cy_nongmin",
+      "name": "初忆┃农民影视",
       "type": 3,
-      "api": "csp_Tegou",
+      "api": "csp_NongMin",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5675,22 +5675,22 @@
       "spider": "http://rihou.vip:88/hccx/HeChengChaXiu.jar"
     },
     {
-      "name": "📦┃玄珠┃APP",
-      "key": "AppV7Xyz",
+      "name": "💎┃Sed┃4 K",
+      "key": "SeedHub",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_SeedHubAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Xyz",
+      "ext": "https://jijietvbox.lol/tv/SeedHub",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_yutang",
-      "name": "初忆┃鱼塘影视",
+      "key": "cy_tegou",
+      "name": "初忆┃特狗影视",
       "type": 3,
-      "api": "csp_Yutang",
+      "api": "csp_Tegou",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -5832,22 +5832,22 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "📦┃衔梦┃APP",
-      "key": "AppV7Xnm",
+      "name": "💎┃七味┃4 K",
+      "key": "Qiwei",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_QiweiAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Xnm",
+      "ext": "https://jijietvbox.lol/tv/Qiwei",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_zjdr",
-      "name": "初忆┃追剧达人",
+      "key": "cy_yutang",
+      "name": "初忆┃鱼塘影视",
       "type": 3,
-      "api": "csp_Zjdr",
+      "api": "csp_Yutang",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -6016,23 +6016,23 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "📦┃鸣泉┃APP",
-      "key": "AppV7Mtq",
+      "name": "💎┃原盘┃4 K",
+      "key": "Zhinan",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_ZhinanAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Mtq",
+      "ext": "https://jijietvbox.lol/tv/Zhinan",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_hongguo",
-      "name": "初忆┃红果短剧",
+      "key": "cy_zjdr",
+      "name": "初忆┃追剧达人",
       "type": 3,
-      "api": "csp_HongGuo",
-      "group": "短剧",
+      "api": "csp_Zjdr",
+      "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -6170,22 +6170,21 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "📦┃琳琅┃APP",
-      "key": "AppV7Llq",
+      "name": "💎┃逸动┃4 K",
+      "key": "SheQuyd",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_SheQuydAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Llq",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_hongguo_bak",
-      "name": "初忆┃红果短剧2",
+      "key": "cy_hongguo",
+      "name": "初忆┃红果短剧",
       "type": 3,
-      "api": "csp_HongGuoBak",
+      "api": "csp_HongGuo",
       "group": "短剧",
       "searchable": 1,
       "quickSearch": 1,
@@ -6336,23 +6335,22 @@
       "jar": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2"
     },
     {
-      "name": "📦┃衔石┃APP",
-      "key": "AppV7Xsz",
+      "name": "💎┃123┃4 K",
+      "key": "SheQu123",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_SheQu123Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Xsz",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_agekkk",
-      "name": "初忆┃4K动漫",
+      "key": "cy_hongguo_bak",
+      "name": "初忆┃红果短剧2",
       "type": 3,
-      "api": "csp_AgeKKK",
-      "group": "动漫",
+      "api": "csp_HongGuoBak",
+      "group": "短剧",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -6454,23 +6452,22 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "name": "📦┃星海┃APP",
-      "key": "AppV7Xhr",
+      "name": "💎┃蜗牛┃4 K",
+      "key": "SheQuwon",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_SheQuwonAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/AppV7Xhr",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_fourkmp",
-      "name": "初忆┃4KMP",
+      "key": "cy_agekkk",
+      "name": "初忆┃4K动漫",
       "type": 3,
-      "api": "csp_FourKMP",
-      "group": "4K",
+      "api": "csp_AgeKKK",
+      "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -6568,22 +6565,22 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "name": "💎┃Sed┃4 K",
-      "key": "SeedHub",
+      "name": "🚀┃瓜子┃秒播",
+      "key": "Guazi",
       "type": 3,
-      "api": "csp_SeedHubAmns",
+      "api": "csp_GuaziAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/SeedHub",
+      "ext": "https://jijietvbox.lol/tv/Guazi",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_mino",
-      "name": "初忆┃MiNO4K",
+      "key": "cy_fourkmp",
+      "name": "初忆┃4KMP",
       "type": 3,
-      "api": "csp_MiNO",
+      "api": "csp_FourKMP",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -6680,22 +6677,22 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "name": "💎┃七味┃4 K",
-      "key": "Qiwei",
+      "name": "🚀┃冬天┃秒播",
+      "key": "NewGrV2",
       "type": 3,
-      "api": "csp_QiweiAmns",
+      "api": "csp_NewGrV2Amns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Qiwei",
+      "ext": "https://jijietvbox.lol/tv/NewGrV2",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_fengye4k",
-      "name": "初忆┃枫叶4K",
+      "key": "cy_mino",
+      "name": "初忆┃MiNO4K",
       "type": 3,
-      "api": "csp_Fengqi4K",
+      "api": "csp_MiNO",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -6794,22 +6791,22 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "name": "💎┃原盘┃4 K",
-      "key": "Zhinan",
+      "name": "🔆┃雪梨┃快速",
+      "key": "AppPtbXpguo",
       "type": 3,
-      "api": "csp_ZhinanAmns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Zhinan",
+      "ext": "https://jijietvbox.lol/tv/Xpguo",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_gulu",
-      "name": "初忆┃咕噜4K",
+      "key": "cy_fengye4k",
+      "name": "初忆┃枫叶4K",
       "type": 3,
-      "api": "csp_Gulu",
+      "api": "csp_Fengqi4K",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -6906,21 +6903,22 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "name": "💎┃逸动┃4 K",
-      "key": "SheQuyd",
+      "name": "🔆┃热播┃快速",
+      "key": "Rbys",
       "type": 3,
-      "api": "csp_SheQuydAmns",
+      "api": "csp_RbysAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/Rbys",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_hetun",
-      "name": "初忆┃河豚4K",
+      "key": "cy_gulu",
+      "name": "初忆┃咕噜4K",
       "type": 3,
-      "api": "csp_Hetun",
+      "api": "csp_Gulu",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7008,21 +7006,22 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "💎┃123┃4 K",
-      "key": "SheQu123",
+      "name": "🔆┃杜北┃快速",
+      "key": "Dubk",
       "type": 3,
-      "api": "csp_SheQu123Amns",
+      "api": "csp_DubkAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/Dubk",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_mofang4k",
-      "name": "初忆┃魔方4K",
+      "key": "cy_hetun",
+      "name": "初忆┃河豚4K",
       "type": 3,
-      "api": "csp_Mofang4K",
+      "api": "csp_Hetun",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7100,21 +7099,22 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "💎┃蜗牛┃4 K",
-      "key": "SheQuwon",
+      "name": "🔆┃荐片┃快速",
+      "key": "JPian",
       "type": 3,
-      "api": "csp_SheQuwonAmns",
+      "api": "csp_JPianAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/JPian",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_piandi",
-      "name": "初忆┃片帝4K",
+      "key": "cy_mofang4k",
+      "name": "初忆┃魔方4K",
       "type": 3,
-      "api": "csp_Piandi",
+      "api": "csp_Mofang4K",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7194,22 +7194,21 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🚀┃瓜子┃秒播",
-      "key": "Guazi",
+      "name": "🌍┃爱瓜┃墙外",
+      "key": "AiGua",
       "type": 3,
-      "api": "csp_GuaziAmns",
+      "api": "csp_AiGuaAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Guazi",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_yidong4k",
-      "name": "初忆┃移动4K",
+      "key": "cy_piandi",
+      "name": "初忆┃片帝4K",
       "type": 3,
-      "api": "csp_Yidong4K",
+      "api": "csp_Piandi",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7292,10 +7291,10 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🚀┃金牌┃秒播",
-      "key": "JinPai",
+      "name": "🌍┃U视┃墙外",
+      "key": "Ysp",
       "type": 3,
-      "api": "csp_JinPaiAmns",
+      "api": "csp_YspAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -7303,10 +7302,10 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_tiantang",
-      "name": "初忆┃天堂4K",
+      "key": "cy_yidong4k",
+      "name": "初忆┃移动4K",
       "type": 3,
-      "api": "csp_Tiantang",
+      "api": "csp_Yidong4K",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7392,22 +7391,21 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🚀┃冬天┃秒播",
-      "key": "NewGrV2",
+      "name": "🌍┃欧乐┃墙外",
+      "key": "Olyy",
       "type": 3,
-      "api": "csp_NewGrV2Amns",
+      "api": "csp_OlyyAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/NewGrV2",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_banyue4k",
-      "name": "初忆┃半月4K",
+      "key": "cy_tiantang",
+      "name": "初忆┃天堂4K",
       "type": 3,
-      "api": "csp_BanYue4K",
+      "api": "csp_Tiantang",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7487,22 +7485,21 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔆┃雪梨┃快速",
-      "key": "AppPtbXpguo",
+      "name": "🌍┃壹帆┃墙外",
+      "key": "Aiyf",
       "type": 3,
-      "api": "csp_AppPtbAmns",
+      "api": "csp_AiyfAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Xpguo",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_miaokan4k",
-      "name": "初忆┃秒看4K",
+      "key": "cy_banyue4k",
+      "name": "初忆┃半月4K",
       "type": 3,
-      "api": "csp_MiaoKan4K",
+      "api": "csp_BanYue4K",
       "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
@@ -7578,23 +7575,26 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔆┃热播┃快速",
-      "key": "Rbys",
+      "name": "📡┃哔哩┃Live",
+      "key": "Bilive",
       "type": 3,
-      "api": "csp_RbysAmns",
+      "api": "csp_BiliveAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Rbys",
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_muou4k",
-      "name": "初忆┃木偶4K",
+      "key": "cy_miaokan4k",
+      "name": "初忆┃秒看4K",
       "type": 3,
-      "api": "csp_MuOu4K",
-      "group": "网盘",
+      "api": "csp_MiaoKan4K",
+      "group": "4K",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -7669,23 +7669,26 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔆┃杜北┃快速",
-      "key": "Dubk",
+      "name": "📡┃虎牙┃Live",
+      "key": "HuyaLive",
       "type": 3,
-      "api": "csp_DubkAmns",
+      "api": "csp_HuyaLiveAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Dubk",
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_kishuto",
-      "name": "初忆┃4K聚合",
+      "key": "cy_muou4k",
+      "name": "初忆┃木偶4K",
       "type": 3,
-      "api": "csp_Kishuto",
-      "group": "聚合",
+      "api": "csp_MuOu4K",
+      "group": "网盘",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -7762,23 +7765,22 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔆┃荐片┃快速",
-      "key": "JPian",
+      "name": "🏆┃飞球┃体育",
+      "key": "FeiqLive",
       "type": 3,
-      "api": "csp_JPianAmns",
+      "api": "csp_FeiqLiveAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/JPian",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_hqdianbo",
-      "name": "初忆┃高清点播",
+      "key": "cy_kishuto",
+      "name": "初忆┃4K聚合",
       "type": 3,
-      "api": "csp_HQDianBo",
-      "group": "影视",
+      "api": "csp_Kishuto",
+      "group": "聚合",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -7841,21 +7843,22 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔆┃爱看┃采集",
-      "key": "AiBot",
+      "name": "🏆┃叭叭┃体育",
+      "key": "BbkqLive",
       "type": 3,
-      "api": "csp_AiBotAmns",
+      "api": "csp_BbkqLiveAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": "https://jijietvbox.lol/tv/BbkqLive",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_kanju",
-      "name": "初忆┃看剧AI",
+      "key": "cy_hqdianbo",
+      "name": "初忆┃高清点播",
       "type": 3,
-      "api": "csp_KanjuAI",
+      "api": "csp_HQDianBo",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -7920,21 +7923,30 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🌍┃爱瓜┃墙外",
-      "key": "AiGua",
+      "name": "🎉┃合集┃哔哩",
+      "key": "BiliHeji",
       "type": 3,
-      "api": "csp_AiGuaAmns",
+      "api": "csp_BiliAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
+      "ext": {
+        "home": "1",
+        "json": "https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_rejutv",
-      "name": "初忆┃热剧TV",
+      "key": "cy_kanju",
+      "name": "初忆┃看剧AI",
       "type": 3,
-      "api": "csp_ReJuTV",
+      "api": "csp_KanjuAI",
       "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
@@ -8004,10 +8016,10 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🌍┃U视┃墙外",
-      "key": "Ysp",
+      "name": "🔍┃飞鱼┃盘搜",
+      "key": "PSfish",
       "type": 3,
-      "api": "csp_YspAmns",
+      "api": "csp_PSfishAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -8015,11 +8027,11 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_girigiri",
-      "name": "初忆┃GiriGiri爱动漫",
+      "key": "cy_rejutv",
+      "name": "初忆┃热剧TV",
       "type": 3,
-      "api": "csp_Girigiri",
-      "group": "动漫",
+      "api": "csp_ReJuTV",
+      "group": "影视",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -8074,10 +8086,10 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🌍┃欧乐┃墙外",
-      "key": "Olyy",
+      "name": "🔍┃觅寻┃盘搜",
+      "key": "PSdju",
       "type": 3,
-      "api": "csp_OlyyAmns",
+      "api": "csp_PSdjuAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
@@ -8085,10 +8097,10 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_mifun",
-      "name": "初忆┃MiFun动漫",
+      "key": "cy_girigiri",
+      "name": "初忆┃GiriGiri爱动漫",
       "type": 3,
-      "api": "csp_MiFun",
+      "api": "csp_Girigiri",
       "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
@@ -8138,21 +8150,23 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🌍┃壹帆┃墙外",
-      "key": "Aiyf",
+      "name": "📽️┃嗷嗚┃短剧",
+      "key": "DjHggg",
       "type": 3,
-      "api": "csp_AiyfAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
+      "api": "csp_HgggAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://jijietvbox.lol/tv/DjHggg",
+      "genre": "shortdrama",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_dmbs",
-      "name": "初忆┃动漫巴士",
+      "key": "cy_mifun",
+      "name": "初忆┃MiFun动漫",
       "type": 3,
-      "api": "csp_DongManBaShi",
+      "api": "csp_MiFun",
       "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
@@ -8202,25 +8216,21 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "📡┃哔哩┃Live",
-      "key": "Bilive",
+      "name": "📂️┃资源┃中心",
+      "key": "MyAll",
       "type": 3,
-      "api": "csp_BiliveAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
+      "api": "csp_MyAllAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_dmghg",
-      "name": "初忆┃共和动漫",
+      "key": "cy_dmbs",
+      "name": "初忆┃动漫巴士",
       "type": 3,
-      "api": "csp_Dmghg",
+      "api": "csp_DongManBaShi",
       "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
@@ -8269,25 +8279,22 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "📡┃虎牙┃Live",
-      "key": "HuyaLive",
+      "name": "更新日期:【侏罗纪】",
+      "key": "Y360",
       "type": 3,
-      "api": "csp_HuyaLiveAmns",
-      "searchable": 1,
-      "quickSearch": 1,
+      "api": "csp_Y360Amns",
+      "searchable": 0,
+      "quickSearch": 0,
       "changeable": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
+      "ext": "https://jijietvbox.lol/tv/Y360",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_xifan",
-      "name": "初忆┃稀饭动漫",
+      "key": "cy_dmghg",
+      "name": "初忆┃共和动漫",
       "type": 3,
-      "api": "csp_Xifan",
+      "api": "csp_Dmghg",
       "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
@@ -8336,22 +8343,23 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🏆┃飞球┃体育",
-      "key": "FeiqLive",
+      "name": "🔥┃经典┃推荐",
+      "key": "Xxxg",
       "type": 3,
-      "api": "csp_FeiqLiveAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
+      "api": "csp_XxxgAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "https://jijietvbox.lol/tv/Xxxg",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_wupingtai",
-      "name": "初忆┃官方聚合",
+      "key": "cy_xifan",
+      "name": "初忆┃稀饭动漫",
       "type": 3,
-      "api": "csp_WuPingTai",
-      "group": "聚合",
+      "api": "csp_Xifan",
+      "group": "动漫",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -8400,28 +8408,26 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🏆┃叭叭┃体育",
-      "key": "BbkqLive",
+      "name": "🔥┃下饭┃推荐",
+      "key": "Xfdh",
       "type": 3,
-      "api": "csp_BbkqLiveAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/BbkqLive",
+      "api": "csp_XfdhAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_ncat",
-      "name": "初忆┃网飞猫",
+      "name": "金牌影视",
+      "key": "JinPai",
       "type": 3,
-      "api": "csp_Ncat",
-      "group": "影视",
+      "api": "csp_JinPaiAmns",
       "searchable": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "changeable": 1,
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "熊猫影视",
@@ -8473,36 +8479,28 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🎉┃合集┃哔哩",
-      "key": "BiliHeji",
+      "name": "🏆┃瓜子┃体育",
+      "key": "GuaziLive",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 1,
-      "quickSearch": 1,
+      "api": "csp_GuaziLiveAmns",
+      "searchable": 0,
+      "quickSearch": 0,
       "changeable": 1,
-      "ext": {
-        "home": "1",
-        "json": "https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
+      "ext": "https://jijietvbox.lol/tv/GuaziLive",
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_wasu",
-      "name": "初忆┃华数",
+      "name": "盒马短剧",
+      "key": "Hema",
       "type": 3,
-      "api": "csp_Huasu",
-      "group": "影视",
+      "api": "csp_HemaAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "秀儿影院",
@@ -8551,27 +8549,27 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔍┃飞鱼┃盘搜",
-      "key": "PSfish",
+      "name": "🏆┃咖啡┃体育",
+      "key": "KafLive",
       "type": 3,
-      "api": "csp_PSfishAmns",
-      "searchable": 1,
-      "quickSearch": 1,
+      "api": "csp_KafLiveAmns",
+      "searchable": 0,
+      "quickSearch": 0,
       "changeable": 1,
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_xin6v",
-      "name": "初忆┃新6V",
+      "name": "拜拜短剧",
+      "key": "Bddj",
       "type": 3,
-      "api": "csp_Xin6v",
-      "group": "影视",
+      "api": "csp_BddjAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "毒舌影视",
@@ -8620,27 +8618,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔍┃觅寻┃盘搜",
-      "key": "PSdju",
+      "name": "🎉┃歌曲┃哔哩",
+      "key": "BiliGequ",
       "type": 3,
-      "api": "csp_PSdjuAmns",
-      "searchable": 1,
-      "quickSearch": 1,
+      "api": "csp_BiliAmns",
+      "searchable": 0,
+      "quickSearch": 0,
       "changeable": 1,
+      "ext": {
+        "json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_zip0",
-      "name": "初忆┃ZIP0",
+      "name": "围观短剧",
+      "key": "Wgdj",
       "type": 3,
-      "api": "csp_Zip0",
-      "group": "综合影视",
+      "api": "csp_WgdjAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "星辰影院",
@@ -8689,29 +8695,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "📽️┃嗷嗚┃短剧",
-      "key": "DjHggg",
+      "name": "🎉┃戏曲┃哔哩",
+      "key": "BiliXiqu",
       "type": 3,
-      "api": "csp_HgggAmns",
+      "api": "csp_BiliAmns",
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 0,
-      "ext": "https://jijietvbox.lol/tv/DjHggg",
-      "genre": "shortdrama",
+      "changeable": 1,
+      "ext": {
+        "json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_kankanya",
-      "name": "初忆┃看看鸭",
+      "name": "喵喵短剧",
+      "key": "Qmdj",
       "type": 3,
-      "api": "csp_KanKanYa",
-      "group": "影视",
+      "api": "csp_QmdjAmns",
       "searchable": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "喝茶影视",
@@ -8772,28 +8784,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "📽️┃豪堪┃短剧",
-      "key": "HHkk",
+      "name": "📚┃少儿┃教育",
+      "key": "BiliSer",
       "type": 3,
-      "api": "csp_HHkkAmns",
+      "api": "csp_BiliAmns",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "genre": "shortdrama",
+      "ext": {
+        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_bubu",
-      "name": "初忆┃布布",
+      "name": "星星短剧",
+      "key": "Xydj",
       "type": 3,
-      "api": "csp_BuBu",
-      "group": "影视",
+      "api": "csp_XydjAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "策弛影视",
@@ -8839,27 +8858,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "📂️┃资源┃中心",
-      "key": "MyAll",
+      "name": "📚┃小学┃教育",
+      "key": "BiliXxue",
       "type": 3,
-      "api": "csp_MyAllAmns",
+      "api": "csp_BiliAmns",
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 0,
+      "changeable": 1,
+      "ext": {
+        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_dmxq",
-      "name": "初忆┃大米星球",
+      "name": "热播影视",
+      "key": "Rbys",
       "type": 3,
-      "api": "csp_Dmxq",
-      "group": "影视",
+      "api": "csp_RbysAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Rbys",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "茶杯狐影视",
@@ -8904,28 +8931,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "更新日期:【侏罗纪】",
-      "key": "Y360",
+      "name": "📚┃初中┃教育",
+      "key": "BiliCzong",
       "type": 3,
-      "api": "csp_Y360Amns",
+      "api": "csp_BiliAmns",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/Y360",
+      "ext": {
+        "json": "https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_dbku",
-      "name": "初忆┃独播库",
+      "name": "橘汁影视",
+      "key": "Juzhi",
       "type": 3,
-      "api": "csp_Dbku",
-      "group": "影视",
+      "api": "csp_JuzhiAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Juzhi",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "瓜籽影院",
@@ -8970,28 +9004,35 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔥┃经典┃推荐",
-      "key": "Xxxg",
+      "name": "📚┃高中┃教育",
+      "key": "BiliGzong",
       "type": 3,
-      "api": "csp_XxxgAmns",
+      "api": "csp_BiliAmns",
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 0,
-      "ext": "https://jijietvbox.lol/tv/Xxxg",
+      "changeable": 1,
+      "ext": {
+        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      },
       "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_luoxue",
-      "name": "初忆┃洛雪TV",
+      "name": "杜北影视",
+      "key": "Dubk",
       "type": 3,
-      "api": "csp_LuoXueTV",
-      "group": "影视",
+      "api": "csp_DubkAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Dubk",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "布卡影视",
@@ -9039,10 +9080,10 @@
       "jar": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;0bfb7d17ae7197a09a59f2c54c360fb9"
     },
     {
-      "name": "🔥┃下饭┃推荐",
-      "key": "Xfdh",
+      "name": "🏪┃应用┃商店",
+      "key": "Store",
       "type": 3,
-      "api": "csp_XfdhAmns",
+      "api": "csp_StoreAmns",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -9050,16 +9091,16 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
     },
     {
-      "key": "cy_nfgc",
-      "name": "初忆┃奈飞工厂",
+      "name": "瓜子影视",
+      "key": "Guazi",
       "type": 3,
-      "api": "csp_Nfgc",
-      "group": "影视",
+      "api": "csp_GuaziAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Guazi",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "一帆影视",
@@ -9098,28 +9139,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "🏆┃瓜子┃体育",
-      "key": "GuaziLive",
+      "name": "秋天影视",
+      "key": "NewGrV2",
       "type": 3,
-      "api": "csp_GuaziLiveAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": "https://jijietvbox.lol/tv/GuaziLive",
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_qiwei",
-      "name": "初忆┃七味",
-      "type": 3,
-      "api": "csp_QiWei",
-      "group": "影视",
+      "api": "csp_NewGrV2Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/NewGrV2",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "欧乐影视",
@@ -9159,27 +9188,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "🏆┃咖啡┃体育",
-      "key": "KafLive",
+      "name": "大师兄影视",
+      "key": "AppV7Dsx",
       "type": 3,
-      "api": "csp_KafLiveAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_wabibabu",
-      "name": "初忆┃歪比巴卜",
-      "type": 3,
-      "api": "csp_WaBiBaBu",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Dsx",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "奇迹",
@@ -9218,35 +9236,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "🎉┃歌曲┃哔哩",
-      "key": "BiliGequ",
+      "name": "星舰影视",
+      "key": "AppV7Fz",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_wangfei",
-      "name": "初忆┃网飞TV",
-      "type": 3,
-      "api": "csp_WfTV",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Fz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "小镇",
@@ -9284,35 +9283,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "🎉┃戏曲┃哔哩",
-      "key": "BiliXiqu",
+      "name": "野狼影视",
+      "key": "AppV7Xy",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_xiaoji",
-      "name": "初忆┃小鸡看看",
-      "type": 3,
-      "api": "csp_Xiaoji",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xy",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "Youtube1",
@@ -9366,35 +9346,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "📚┃少儿┃教育",
-      "key": "BiliSer",
+      "name": "锦绣影视",
+      "key": "AppV7Zjdr",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_xpg",
-      "name": "初忆┃小苹果",
-      "type": 3,
-      "api": "csp_Xpg",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Zjdr",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "Youtube2",
@@ -9445,36 +9406,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "📚┃小学┃教育",
-      "key": "BiliXxue",
+      "name": "珍珠影视",
+      "key": "AppV7Xyz",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_xinshixun",
-      "name": "初忆┃新视讯",
-      "type": 3,
-      "api": "csp_XinShiXun",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filter": null,
-      "group": "影视",
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xyz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "bili",
@@ -9525,35 +9466,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "📚┃初中┃教育",
-      "key": "BiliCzong",
+      "name": "如梦影视",
+      "key": "AppV7Xnm",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_yingxiang",
-      "name": "初忆┃映像星球",
-      "type": 3,
-      "api": "csp_YingXiang",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xnm",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "梨瓜",
@@ -9599,35 +9521,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "📚┃高中┃教育",
-      "key": "BiliGzong",
+      "name": "蓝天影视",
+      "key": "AppV7Mtq",
       "type": 3,
-      "api": "csp_BiliAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 1,
-      "ext": {
-        "json": "https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz",
-        "cookie": ""
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 1.433
-      },
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_yunbo808",
-      "name": "初忆┃云播",
-      "type": 3,
-      "api": "csp_YunBo",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Mtq",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "ACFun",
@@ -9673,27 +9576,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "name": "🏪┃应用┃商店",
-      "key": "Store",
+      "name": "未来影视",
+      "key": "AppV7Llq",
       "type": 3,
-      "api": "csp_StoreAmns",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74"
-    },
-    {
-      "key": "cy_yunzhenxiang",
-      "name": "初忆┃云帧享",
-      "type": 3,
-      "api": "csp_YunZhenXiang",
-      "group": "影视",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Llq",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "七猫短剧",
@@ -9728,16 +9620,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "key": "cy_jcy",
-      "name": "初忆┃囧次元",
+      "name": "衔石影视",
+      "key": "AppV7Xsz",
       "type": 3,
-      "api": "csp_JiongCiYuan",
-      "group": "动漫",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xsz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "河马短剧",
@@ -9775,16 +9667,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "key": "戏曲",
-      "name": "戏曲大全┃刺桐",
+      "name": "星海影视",
+      "key": "AppV7Xhr",
       "type": 3,
-      "api": "csp_Bili",
+      "api": "csp_AppV7Amns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "jar": "http://www.cttv.vip/ys/jar/bhxq.jar",
-      "ext": "http://www.cttv.vip/ys/jar/Blixq.json",
-      "spider": "http://www.cttv.vip/ys/jar/bhxq.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xhr",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "围观短剧",
@@ -9816,16 +9708,16 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "key": "cy_kanjume",
-      "name": "初忆┃看剧么",
+      "name": "厂长影视",
+      "key": "Czzy",
       "type": 3,
-      "api": "csp_KanJuMe",
-      "group": "影视",
+      "api": "csp_CzzyAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
-      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Czzy",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
     },
     {
       "key": "好看短剧",
@@ -9859,14 +9751,14 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "key": "cy_zyt",
-      "name": "初忆┃FreeOK",
+      "key": "cy_wupingtai",
+      "name": "初忆┃官方聚合",
       "type": 3,
-      "api": "csp_FreeOK",
-      "group": "影视",
+      "api": "csp_WuPingTai",
+      "group": "聚合",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
@@ -9903,13 +9795,13 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
-      "key": "cy_saohuo",
-      "name": "初忆┃骚火影视",
+      "key": "cy_ncat",
+      "name": "初忆┃网飞猫",
       "type": 3,
-      "api": "csp_SaoHuo",
+      "api": "csp_Ncat",
       "group": "影视",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1,
       "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
       "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
@@ -9957,6 +9849,18 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
+      "key": "cy_wasu",
+      "name": "初忆┃华数",
+      "type": 3,
+      "api": "csp_Huasu",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "三六零",
       "name": "三六零 • 视频",
       "type": 3,
@@ -9986,6 +9890,18 @@
       "changeable": 0,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+    },
+    {
+      "key": "cy_xin6v",
+      "name": "初忆┃新6V",
+      "type": 3,
+      "api": "csp_Xin6v",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "双星99",
@@ -10029,6 +9945,18 @@
       "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+    },
+    {
+      "key": "cy_zip0",
+      "name": "初忆┃ZIP0",
+      "type": 3,
+      "api": "csp_Zip0",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "巴士动漫·2",
@@ -10076,6 +10004,18 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
+      "key": "cy_kankanya",
+      "name": "初忆┃看看鸭",
+      "type": 3,
+      "api": "csp_KanKanYa",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "三六零·2",
       "name": "三六零｜视频",
       "type": 3,
@@ -10114,6 +10054,18 @@
       },
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+    },
+    {
+      "key": "cy_bubu",
+      "name": "初忆┃布布",
+      "type": 3,
+      "api": "csp_BuBu",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "赏月动漫",
@@ -10156,6 +10108,18 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
+      "key": "cy_dmxq",
+      "name": "初忆┃大米星球",
+      "type": 3,
+      "api": "csp_Dmxq",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
@@ -10194,6 +10158,18 @@
       },
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+    },
+    {
+      "key": "cy_dbku",
+      "name": "初忆┃独播库",
+      "type": 3,
+      "api": "csp_Dbku",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "吉里动漫",
@@ -10235,6 +10211,18 @@
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
+      "key": "cy_luoxue",
+      "name": "初忆┃洛雪TV",
+      "type": 3,
+      "api": "csp_LuoXueTV",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "花子动漫",
       "name": "花子 • 动漫",
       "type": 3,
@@ -10258,6 +10246,18 @@
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
+      "key": "cy_nfgc",
+      "name": "初忆┃奈飞工厂",
+      "type": 3,
+      "api": "csp_Nfgc",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "漫国动漫",
       "name": "漫国 • 动漫",
       "type": 3,
@@ -10278,6 +10278,18 @@
       "changeable": 1,
       "spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
+    },
+    {
+      "key": "cy_qiwei",
+      "name": "初忆┃七味",
+      "type": 3,
+      "api": "csp_QiWei",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "马猴影视",
@@ -10310,6 +10322,18 @@
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
+      "key": "cy_wabibabu",
+      "name": "初忆┃歪比巴卜",
+      "type": 3,
+      "api": "csp_WaBiBaBu",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "半日99",
       "name": "半日 • APP",
       "type": 3,
@@ -10340,6 +10364,18 @@
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
+      "key": "cy_wangfei",
+      "name": "初忆┃网飞TV",
+      "type": 3,
+      "api": "csp_WfTV",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "荐片",
       "name": "荐片 • 磁力",
       "api": "csp_JianPian",
@@ -10365,6 +10401,18 @@
       "ext": "https://www.xb6v.com/",
       "spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
+    },
+    {
+      "key": "cy_xiaoji",
+      "name": "初忆┃小鸡看看",
+      "type": 3,
+      "api": "csp_Xiaoji",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "戏曲多多",
@@ -10393,6 +10441,18 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/Panda.jar"
     },
     {
+      "key": "cy_xpg",
+      "name": "初忆┃小苹果",
+      "type": 3,
+      "api": "csp_Xpg",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "全网看",
       "name": "全网看",
       "type": 3,
@@ -10419,6 +10479,19 @@
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
     },
     {
+      "key": "cy_xinshixun",
+      "name": "初忆┃新视讯",
+      "type": 3,
+      "api": "csp_XinShiXun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filter": null,
+      "group": "影视",
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "来看点播",
       "name": "来看点播",
       "type": 3,
@@ -10438,6 +10511,18 @@
       "ext": "https://yayayaaapp.ynf.icu/api.php/app/",
       "spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
       "jar": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1"
+    },
+    {
+      "key": "cy_yingxiang",
+      "name": "初忆┃映像星球",
+      "type": 3,
+      "api": "csp_YingXiang",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "狐狸君",
@@ -10462,6 +10547,18 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/c.jar"
     },
     {
+      "key": "cy_yunbo808",
+      "name": "初忆┃云播",
+      "type": 3,
+      "api": "csp_YunBo",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "大白鲨",
       "name": "大白鲨",
       "type": 3,
@@ -10481,6 +10578,18 @@
       "jar": "https://raw.liucn.cc/box/libs/jar/c.jar",
       "ext": "http://122.228.84.103:6117/api.php/app/",
       "spider": "https://raw.liucn.cc/box/libs/jar/c.jar"
+    },
+    {
+      "key": "cy_yunzhenxiang",
+      "name": "初忆┃云帧享",
+      "type": 3,
+      "api": "csp_YunZhenXiang",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "SeedHub",
@@ -10504,6 +10613,18 @@
       "jar": "https://raw.liucn.cc/box/libs/jar/c.jar",
       "ext": "http://xiutan.shiyifacai.com/zuoan/api.php/app/",
       "spider": "https://raw.liucn.cc/box/libs/jar/c.jar"
+    },
+    {
+      "key": "cy_jcy",
+      "name": "初忆┃囧次元",
+      "type": 3,
+      "api": "csp_JiongCiYuan",
+      "group": "动漫",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "88看球",
@@ -10533,6 +10654,18 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
     },
     {
+      "key": "戏曲",
+      "name": "戏曲大全┃刺桐",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "http://www.cttv.vip/ys/jar/bhxq.jar",
+      "ext": "http://www.cttv.vip/ys/jar/Blixq.json",
+      "spider": "http://www.cttv.vip/ys/jar/bhxq.jar"
+    },
+    {
       "key": "飞球体育",
       "name": "飞球 • 体育",
       "type": 3,
@@ -10558,6 +10691,18 @@
       "jar": "https://raw.liucn.cc/box/libs/jar/HCCX.jar",
       "ext": "https://raw.liucn.cc/box/libs/hccx/短剧网.json",
       "spider": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
+    },
+    {
+      "key": "cy_kanjume",
+      "name": "初忆┃看剧么",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "瓜子体育",
@@ -10587,6 +10732,17 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/XBPQ.jar"
     },
     {
+      "name": "爱看采集",
+      "key": "AiBot",
+      "type": 3,
+      "api": "csp_AiBotAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
+    },
+    {
       "key": "咖啡体育",
       "name": "咖啡 • 体育",
       "type": 3,
@@ -10609,6 +10765,18 @@
       "api": "csp_Juqq",
       "jar": "https://raw.liucn.cc/box/libs/jar/Panda.jar",
       "spider": "https://raw.liucn.cc/box/libs/jar/Panda.jar"
+    },
+    {
+      "key": "cy_zyt",
+      "name": "初忆┃FreeOK",
+      "type": 3,
+      "api": "csp_FreeOK",
+      "group": "影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
     },
     {
       "key": "球通体育",
@@ -10638,6 +10806,18 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
     },
     {
+      "key": "cy_saohuo",
+      "name": "初忆┃骚火影视",
+      "type": 3,
+      "api": "csp_SaoHuo",
+      "group": "影视",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "spider": "https://www.cttv.vip/ys/jar/ctyl.jar",
+      "jar": "https://www.cttv.vip/ys/jar/ctyl.jar"
+    },
+    {
       "key": "蜻蜓FM",
       "name": "蜻蜓 • FM",
       "type": 3,
@@ -10661,6 +10841,18 @@
       "spider": "https://raw.liucn.cc/box/libs/jar/Panda.jar"
     },
     {
+      "name": "王子短剧",
+      "key": "HHkk",
+      "type": 3,
+      "api": "csp_HHkkAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "genre": "shortdrama",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960"
+    },
+    {
       "key": "csp_Ikan",
       "name": "💕┃爱看┃影视",
       "type": 3,
@@ -10668,6 +10860,16 @@
       "playerType": 2,
       "jar": "https://raw.liucn.cc/box/libs/jar/Panda.jar",
       "spider": "https://raw.liucn.cc/box/libs/jar/Panda.jar"
+    },
+    {
+      "key": "柠檬",
+      "name": "点我可换源",
+      "type": 3,
+      "api": "csp_Nmvod",
+      "playerType": 2,
+      "jar": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+      "ext": "https://www.cttv.vip/ys/json/7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1",
+      "spider": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E"
     },
     {
       "key": "csp_FengGo",
