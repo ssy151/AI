@@ -1,5 +1,5 @@
 {
-  "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
+  "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -10,8 +10,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "配置中心",
@@ -25,16 +25,16 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "本地",
       "name": "本地 • 视频",
       "type": 3,
       "api": "csp_LocalFile",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "热播影视",
@@ -47,8 +47,8 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "一起影视",
@@ -58,8 +58,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "天鹅",
@@ -69,8 +69,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "咕噜",
@@ -80,8 +80,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "韩圈",
@@ -91,8 +91,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "多多",
@@ -110,8 +110,8 @@
         "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "web-sign": "ddtvf65f3a83d8d9ad6f"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "师兄",
@@ -130,8 +130,8 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "剧圈99",
@@ -146,8 +146,8 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "半日99",
@@ -162,8 +162,8 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "天堂",
@@ -184,8 +184,8 @@
         "version": "3.0.0.7",
         "decrypt": "1"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "橘汁",
@@ -206,8 +206,8 @@
         "version": "3.0.7.0",
         "decrypt": "1"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "华谊",
@@ -228,8 +228,8 @@
         "version": "6.0.0.1",
         "decrypt": "0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "苹果",
@@ -250,8 +250,8 @@
         "version": "1.0.0.3",
         "decrypt": "1"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "蓝鹰",
@@ -261,14 +261,14 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "蓝鸟",
@@ -284,8 +284,8 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "茉莉Get",
@@ -300,8 +300,8 @@
         "dataIv": "88689667dce61725",
         "ua": "ExoPlayerLib/2.18.1"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "ACFun",
@@ -316,8 +316,8 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩合集",
@@ -336,8 +336,8 @@
         "n": "哔哩合集",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩视频",
@@ -355,16 +355,16 @@
       "ext": {
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "三六零",
       "name": "三六零 • 视频",
       "type": 3,
       "api": "csp_SP360",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "玩偶",
@@ -384,8 +384,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "快映",
@@ -403,8 +403,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "木偶",
@@ -424,8 +424,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "闪电",
@@ -443,8 +443,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "多多",
@@ -463,8 +463,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "虎斑",
@@ -482,8 +482,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "花卷",
@@ -501,8 +501,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "种子",
@@ -519,8 +519,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "七味",
@@ -539,8 +539,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "立播",
@@ -557,8 +557,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "搬运",
@@ -568,8 +568,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "指南",
@@ -584,8 +584,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "茉莉",
@@ -601,8 +601,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "泡沫",
@@ -621,8 +621,8 @@
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "爱盼",
@@ -632,8 +632,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "移动",
@@ -643,8 +643,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "即刻",
@@ -658,8 +658,8 @@
         "type": "list"
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "双星",
@@ -673,8 +673,8 @@
         "type": "list"
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "卡卡",
@@ -688,8 +688,8 @@
         "type": "list"
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "七猫短剧",
@@ -697,8 +697,8 @@
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "河马短剧",
@@ -706,8 +706,8 @@
       "type": 3,
       "api": "csp_ShortHema",
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "围观短剧",
@@ -715,8 +715,8 @@
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "好看短剧",
@@ -724,8 +724,8 @@
       "type": 3,
       "api": "csp_ShortHaokan",
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "星芽短剧",
@@ -733,8 +733,8 @@
       "type": 3,
       "api": "csp_ShortXingya",
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "果果短剧",
@@ -748,32 +748,32 @@
         "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
       },
       "genre": "shortdrama",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "看剧",
       "name": "看剧 • 影视",
       "type": 3,
       "api": "csp_KanJuAI",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "懂片",
       "name": "懂片 • 影视",
       "type": 3,
       "api": "csp_DongPian",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "星辰影视",
       "name": "星辰 • 影视",
       "type": 3,
       "api": "csp_XingChen",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "旺旺影视",
@@ -781,16 +781,16 @@
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "独播影视",
       "name": "独播 • 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "瓜子影视",
@@ -810,8 +810,8 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "厂长影视",
@@ -822,8 +822,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "金牌影视",
@@ -831,8 +831,8 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "爱看机器人",
@@ -842,8 +842,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "1905",
@@ -853,8 +853,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "番社动漫",
@@ -882,56 +882,56 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "赏月动漫",
       "name": "赏月 • 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
       "api": "csp_AnimeXifan",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "巴士动漫",
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "吉里动漫",
       "name": "吉里 • 动漫",
       "type": 3,
       "api": "csp_AnimeGiri",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "花子动漫",
       "name": "花子 • 动漫",
       "type": 3,
       "api": "csp_AnimeHuazi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "漫国动漫",
       "name": "漫国 • 动漫",
       "type": 3,
       "api": "csp_AnimeGHG",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "荐片",
@@ -943,8 +943,8 @@
           "https://www.zxfmj.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "New6v",
@@ -955,8 +955,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.xb6v.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "美剧迷",
@@ -966,8 +966,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "迅雷吧",
@@ -978,8 +978,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://xunlei8.me",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "电影港",
@@ -989,8 +989,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "阿里云盘",
@@ -1004,8 +1004,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "夸克网盘",
@@ -1019,8 +1019,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "UC网盘",
@@ -1034,8 +1034,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "百度网盘",
@@ -1049,8 +1049,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "迅雷云盘",
@@ -1064,8 +1064,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "光鸭云盘",
@@ -1079,8 +1079,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "天翼云盘",
@@ -1094,8 +1094,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "123云盘",
@@ -1109,8 +1109,8 @@
         "type": "list",
         "ratio": 1.433
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "觅盘",
@@ -1121,8 +1121,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "盘搜",
@@ -1133,8 +1133,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "酷乐",
@@ -1145,8 +1145,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "百酷",
@@ -1157,8 +1157,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "趣盘",
@@ -1169,8 +1169,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "鬼鬼",
@@ -1181,8 +1181,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "88看球",
@@ -1195,8 +1195,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "飞球体育",
@@ -1209,8 +1209,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "瓜子体育",
@@ -1223,8 +1223,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "咖啡体育",
@@ -1237,8 +1237,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "球通体育",
@@ -1251,8 +1251,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "呦呦DJ",
@@ -1265,8 +1265,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "蜻蜓FM",
@@ -1279,8 +1279,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "听友听书",
@@ -1293,8 +1293,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "世界听书",
@@ -1317,8 +1317,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "博看听书",
@@ -1331,8 +1331,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "戏曲多多",
@@ -1345,8 +1345,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "兔小贝",
@@ -1360,8 +1360,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "贝乐虎",
@@ -1375,8 +1375,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩哔哩音乐",
@@ -1394,8 +1394,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩哔哩听书",
@@ -1413,8 +1413,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩哔哩相声",
@@ -1432,8 +1432,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩哔哩小品",
@@ -1451,8 +1451,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "哔哩哔哩戏曲",
@@ -1470,8 +1470,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "少儿教育",
@@ -1489,8 +1489,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "小学课堂",
@@ -1508,8 +1508,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "初中课堂",
@@ -1527,8 +1527,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "高中课堂",
@@ -1546,8 +1546,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "急救教学",
@@ -1562,8 +1562,8 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "养生堂",
@@ -1577,8 +1577,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     },
     {
       "key": "push_agent",
@@ -1589,8 +1589,8 @@
       "filterable": 0,
       "changeable": 0,
       "hide": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;a986f2d3fd4eab9180ec2bb66c9c9d8c"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
     }
   ],
   "lives": [
