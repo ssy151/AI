@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:09:01",
+  "updated_at": "2026-12-24 03:46:44",
   "repo": "ssy151/AI",
   "sources": [
     {
@@ -153,14 +153,14 @@
     }
   ],
   "merge": {
-    "raw_sites": 1644,
-    "kept_sites": 1286,
+    "raw_sites": 1645,
+    "kept_sites": 1287,
     "dup_sites": 340,
     "dropped_local": 10,
     "dropped_empty": 8,
-    "csp_sites": 1326,
+    "csp_sites": 1327,
     "maccms_sites": 297,
     "type4_sites": 3,
-    "sites_with_jar": 1319
+    "sites_with_jar": 1320
   }
 }
