@@ -1,12 +1,12 @@
-# sy-tvbox
+# AI · TVBox / 影视仓 自动聚合配置
 
-> 本仓库由 `ssy151` 基于 YiMing918 的开源项目 ym-tvbox（MIT 许可）修改而来，是**完全独立运行**的自用版：配置地址、下载包前缀、工作流与全部链接都只指向本仓库 `ssy151/sy-tvbox`，运行时不访问、不依赖原仓库；合并与探活逻辑与原项目保持一致。
+> 本仓库由 `ssy151` 基于 YiMing918 的开源项目 ym-tvbox（MIT 许可）修改而来，是**完全独立运行**的自用版：配置地址、下载包前缀、工作流与全部链接都只指向本仓库 `ssy151/AI`，运行时不访问、不依赖原仓库；合并与探活逻辑与原项目保持一致。
 
 个人专属 TVBox / 影视仓影视接口。多源聚合，每日自动探活合并，永久地址直达。**零基础也能用：下面每一步都拆开了写，照着点就行。**
 
 ![更新](https://img.shields.io/badge/%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0-%E6%AF%8F%E6%97%A5%2005%3A30-brightgreen) ![站点](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-约220-blue) ![上游](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8%E6%BA%90-6%20%E4%B8%AA-orange) ![License](https://img.shields.io/badge/license-MIT-green)
 
-**直达链接**：[配置地址（点开就是成品）](https://raw.githubusercontent.com/ssy151/sy-tvbox/main/peter_tvbox_pro.json) · [下载最新版存档包](https://github.com/ssy151/sy-tvbox/releases/latest)
+**直达链接**：[配置地址（点开就是成品）](https://raw.githubusercontent.com/ssy151/AI/main/peter_tvbox_pro.json) · [下载最新版存档包](https://github.com/ssy151/AI/releases/latest)
 
 ## 目录
 
@@ -114,8 +114,8 @@
 
 | 文件 | 用途 | 谁需要 |
 | --- | --- | --- |
-| （不用下文件）配置地址 `https://raw.githubusercontent.com/ssy151/sy-tvbox/main/peter_tvbox_pro.json` | 填进影视仓直接用，每天自动是最新版 | 所有人（方式一） |
-| `sy-tvbox-deploy-*.zip`（在 Releases 里） | 整仓**存档 / 迁移快照**：哪天想把整套东西搬走、或离线留底时用；解压能看到成品 JSON + 合并脚本 + 工作流文件 | 想留底 / 迁移的人 |
+| （不用下文件）配置地址 `https://raw.githubusercontent.com/ssy151/AI/main/peter_tvbox_pro.json` | 填进影视仓直接用，每天自动是最新版 | 所有人（方式一） |
+| `AI-deploy-*.zip`（在 Releases 里） | 整仓**存档 / 迁移快照**：哪天想把整套东西搬走、或离线留底时用；解压能看到成品 JSON + 合并脚本 + 工作流文件 | 想留底 / 迁移的人 |
 | `SHA256SUMS.txt`（在 Releases 里，和 zip 放一起） | 校验文件：里面写着 zip 的 SHA-256 指纹，下载后可核对文件有没有损坏或被调包 | 下了 zip 的人 |
 | GitHub 自动生成的 **Source code (zip / tar.gz)** | 这是 GitHub 给每个发行版自动附的源码快照，**不是部署包**，别下错 | 不用下 |
 
@@ -140,12 +140,12 @@
 1. 先把配置地址准备好（长按下面这行复制，注意**从 h 到 n 完整复制，别多空格、别少字符**）：
 
    ```
-   https://raw.githubusercontent.com/ssy151/sy-tvbox/main/peter_tvbox_pro.json
+   https://raw.githubusercontent.com/ssy151/AI/main/peter_tvbox_pro.json
    ```
 
    国内网络拉这个地址很慢或打不开时，用加速地址（内容完全一致）：
    ```
-   https://gh-proxy.com/https://raw.githubusercontent.com/ssy151/sy-tvbox/main/peter_tvbox_pro.json
+   https://gh-proxy.com/https://raw.githubusercontent.com/ssy151/AI/main/peter_tvbox_pro.json
    ```
 
 2. 打开手机上的**影视仓** App → 点右上角的**设置（齿轮图标）** → 找到**「配置地址」**那一栏点进去（不同版本菜单名字可能略有差别，认准「配置」二字）。
@@ -180,7 +180,7 @@
 
 1. **注册 / 登录 GitHub**：打开 [github.com](https://github.com)，没账号点右上角 **Sign up** 按提示注册（要一个邮箱），有账号直接登录。
 2. **Fork（复制一份仓库到你账号下）**：打开本仓库页面 → 点右上角 **Fork** 按钮 → 点 **Create fork**。
-   - 做到这里你应该看到：页面跳到你自己账号下的同名仓库，地址变成 `github.com/你的用户名/sy-tvbox`。
+   - 做到这里你应该看到：页面跳到你自己账号下的同名仓库，地址变成 `github.com/你的用户名/AI`。
 3. **启用 Actions（最关键的一步，不做就永远不会自动更新）**：在你自己的仓库页 → 点顶部 **Actions** 标签 → 如果看到一段提示文字，点里面的 **I understand my workflows, go ahead and enable them**（启用工作流）按钮。
    - 做到这里你应该看到：Actions 页左侧出现工作流名单，其中有 **Update TVBox config**。
    - 为什么要手动开：GitHub 的平台规则——Fork 来的仓库默认关掉自动任务，对所有仓库一视同仁，不是代码有问题。本工作流**零密钥**（上游全是公开源），启用后不用再配任何东西。
@@ -189,8 +189,8 @@
 5. **确认产物生成**：回到仓库主页，看 `peter_tvbox_pro.json` 文件后面的更新时间是不是刚刚。
    - 是刚刚 = 你这条生产线通了。
 6. **拿你自己的配置地址**（二选一，把 `你的用户名` 换成你的 GitHub 用户名）：
-   - **raw 直达**（更新最及时）：`https://raw.githubusercontent.com/你的用户名/sy-tvbox/main/peter_tvbox_pro.json`
-   - **jsDelivr 镜像**（国内拉取更快更稳，但镜像有缓存，刚更新完可能晚几小时才刷新）：`https://gcore.jsdelivr.net/gh/你的用户名/sy-tvbox@main/peter_tvbox_pro.json`
+   - **raw 直达**（更新最及时）：`https://raw.githubusercontent.com/你的用户名/AI/main/peter_tvbox_pro.json`
+   - **jsDelivr 镜像**（国内拉取更快更稳，但镜像有缓存，刚更新完可能晚几小时才刷新）：`https://gcore.jsdelivr.net/gh/你的用户名/AI@main/peter_tvbox_pro.json`
 7. **填进影视仓**：照「使用方式一」的第 2 步起做一遍，只是把地址换成第 6 步你自己的那条。
    - 做到这里你应该看到：首页刷出站点名单——完成。此后每天北京时间 05:30 自动更新，你什么都不用管。
 
@@ -346,7 +346,7 @@
 | `README.md` | 就是你正在看的这份说明 |
 | `LICENSE` | 开源许可证（MIT），说明这份东西可以怎么用 |
 
-> 仓库 Actions 页地址：`https://github.com/ssy151/sy-tvbox/actions` —— 左侧是工作流名单，右侧是历次运行记录；Fork 后先在这里把 update 工作流启用，之后每天 05:30 自动跑，绿勾即成功。
+> 仓库 Actions 页地址：`https://github.com/ssy151/AI/actions` —— 左侧是工作流名单，右侧是历次运行记录；Fork 后先在这里把 update 工作流启用，之后每天 05:30 自动跑，绿勾即成功。
 
 ## 收录内容
 
@@ -450,7 +450,7 @@ A：正常。GitHub 的定时任务高峰期偶尔延迟，差几个小时到一
 影视仓 / TVBox 里打开「设置 → 配置地址」，粘任意一个地址（把文件名换成想用的那个）：
 
 ```
-https://raw.githubusercontent.com/ssy151/sy-tvbox/main/tvbox-categories.json
+https://raw.githubusercontent.com/ssy151/AI/main/tvbox-categories.json
 ```
 
 ### 推荐顺序

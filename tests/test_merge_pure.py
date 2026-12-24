@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Pure-function tests for merge.py (sy-tvbox).
+"""Pure-function tests for merge.py (AI).
 
 These tests cover ONLY the deterministic, network-free helpers of
 merge.py: URL canonicalisation / dedupe identity, type normalisation,

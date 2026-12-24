@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Auto-merge TVBox config for ssy151/sy-tvbox.
+Auto-merge TVBox config for ssy151/AI.
 
 Fetches several public TVBox configs, probes every CMS (type 0/1) endpoint,
 drops the dead ones, smart-dedupes the jar (type 3) sources, binds every
@@ -1244,7 +1244,7 @@ def build_evidence(run_date, sites, prev_sites, report, verdicts,
         "quality_note": "本管线只探存活不测画质；站名 4K/2160 宣称"
                         "未经实测，一律降标网盘（测不到真 2160p 不标 4K）",
     }
-    md = ["# sy-tvbox 实测证据（%s）" % run_date, "",
+    md = ["# AI 实测证据（%s）" % run_date, "",
           "站 %d（上轮 %d）/ 解析 %d / 直播 %d。CMS 探活 %d 个端点：%s。" % (
               len(sites), len(prev), parses_n, lives_n, len(verdicts),
               "，".join("%s %d" % kv for kv in sorted(dist.items()))),
