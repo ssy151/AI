@@ -36,7 +36,7 @@
     "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
     "studentlive.migucloud.com=base-v4v6-miguvideo.e.cdn.chinamobile.com"
   ],
-  "warningText": "阅映精选版：从 1287 个聚合站点中筛出 920 个影视点播源（采集站 69、网页站 10、jar 影视源 841），按订阅轮转，全集导入阅映",
+  "warningText": "阅映精选版：从 1290 个聚合站点中筛出 923 个影视点播源（采集站 69、网页站 10、jar 影视源 844），按订阅轮转，全集导入阅映",
   "spider": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169",
   "sites": [
     {
@@ -2088,8 +2088,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "csp_SeedHub",
@@ -2284,8 +2284,8 @@
         "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "web-sign": "ddtvf65f3a83d8d9ad6f"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "七新",
@@ -2466,24 +2466,21 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "泡沫",
-      "name": "泡沫 • 4K",
+      "key": "茉莉",
+      "name": "茉莉 • 4K",
       "type": 3,
-      "api": "csp_Pomo",
+      "api": "csp_HDmoli",
       "searchable": 1,
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://pomo.mom",
-          "https://pomo4k.mom",
-          "https://www.omo1.cc",
-          "https://www.omo2.cc",
-          "https://www.omo3.cc"
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
         ]
       },
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "奈飞中文",
@@ -2671,18 +2668,24 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "热播影视",
-      "name": "热播 • APP",
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
       "type": 3,
-      "api": "csp_AppRJ",
+      "api": "csp_Pomo",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
       "ext": {
-        "url": "http://v.rbotv.cn"
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "timeout": 60,
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "玩我哥哥",
@@ -2872,15 +2875,18 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "天鹅",
-      "name": "天鹅 • APP",
+      "key": "热播影视",
+      "name": "热播 • APP",
       "type": 3,
-      "api": "csp_AppTe",
+      "api": "csp_AppRJ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "ext": {
+        "url": "http://v.rbotv.cn"
+      },
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "玩偶哥哥",
@@ -3072,21 +3078,15 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "蓝鹰",
-      "name": "蓝鹰 • APP",
+      "key": "天鹅",
+      "name": "天鹅 • APP",
       "type": 3,
-      "api": "csp_AppQi",
+      "api": "csp_AppTe",
       "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
-        "dataKey": "URTv126FWgep6QQy",
-        "dataIv": "URTv126FWgep6QQy",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "quickSearch": 1,
+      "filterable": 0,
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "玩偶运输车",
@@ -3281,25 +3281,15 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "瓜子影视",
-      "name": "瓜子 • 影视",
+      "key": "看么",
+      "name": "看么 • APP",
       "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "api": "csp_KanJuMe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "一起看 ",
@@ -3470,12 +3460,21 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "巴士动漫",
-      "name": "巴士 • 动漫",
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP",
       "type": 3,
-      "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "央视经典",
@@ -3644,24 +3643,19 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "师兄",
-      "name": "师兄 • APP",
+      "key": "星缘",
+      "name": "星梦 • APP",
       "type": 3,
-      "api": "csp_AppV7",
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
       "ext": {
-        "host": "http://appp.dsx.ac/ndsx.php",
-        "version": "4.0.6",
-        "version_number": "4006",
-        "pk_id": "com.qdsj.zxt.hzjc",
-        "build_time": "1790053427039",
-        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
-        "apk_length": "59954699",
-        "platform": "",
-        "platform_version": "TP1A.220624.014",
-        "user_agent": "Dart/3.11 (dart:io)"
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "29f93259f461f29c",
+        "dataIv": "29f93259f461f29c"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "小柚",
@@ -3827,17 +3821,25 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
-      "key": "荐片",
-      "name": "荐片 • 磁力",
-      "api": "csp_JianPian",
+      "key": "瓜子影视",
+      "name": "瓜子 • 影视",
       "type": 3,
+      "api": "csp_Gz360",
       "ext": {
         "site": [
-          "https://www.zxfmj.com"
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
         ]
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "南坊",
@@ -4045,6 +4047,14 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
+      "key": "巴士动漫",
+      "name": "巴士 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeBashi",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "萌米",
       "name": "👀┃萌米┃App",
       "type": 3,
@@ -4228,6 +4238,26 @@
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
     },
     {
+      "key": "师兄",
+      "name": "师兄 • APP",
+      "type": 3,
+      "api": "csp_AppV7",
+      "ext": {
+        "host": "http://appp.dsx.ac/ndsx.php",
+        "version": "4.0.6",
+        "version_number": "4006",
+        "pk_id": "com.qdsj.zxt.hzjc",
+        "build_time": "1790053427039",
+        "sign_md5": "56a4bb80bd67422e9c5b48f003d445c8",
+        "apk_length": "59954699",
+        "platform": "",
+        "platform_version": "TP1A.220624.014",
+        "user_agent": "Dart/3.11 (dart:io)"
+      },
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+    },
+    {
       "key": "繁星",
       "name": "💥┃繁星┃App",
       "type": 3,
@@ -4407,6 +4437,19 @@
       "ext": "https://szyyds.cn/tv/uqGL1bNENExT7/hGxpSE5qU=",
       "spider": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c",
       "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
+    },
+    {
+      "key": "荐片",
+      "name": "荐片 • 磁力",
+      "api": "csp_JianPian",
+      "type": 3,
+      "ext": {
+        "site": [
+          "https://www.zxfmj.com"
+        ]
+      },
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
     },
     {
       "key": "csp_Nmys",
