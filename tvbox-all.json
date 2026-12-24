@@ -2100,18 +2100,6 @@
    "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
   },
   {
-   "key": "wex_Doubanaaaa",
-   "name": "\ud83d\udc2e\u3010\u66f4\u65b0\u65e5\u671f:20261224\u3011\ud83d\udc2e",
-   "type": 3,
-   "api": "csp_NewDouBanGuard",
-   "indexs": 1,
-   "searchable": 0,
-   "quickSearch": 0,
-   "filterable": 0,
-   "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-   "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
-  },
-  {
    "key": "wex_Wexconfig",
    "name": "\ud83d\udc2e\u914d\u7f6e\u2503\u4e2d\u5fc3\ud83d\udc2e",
    "type": 3,
@@ -2638,6 +2626,15 @@
    "searchable": 1,
    "changeable": 0,
    "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
+  },
+  {
+   "key": "wex_AnimeAiGongHeGuo",
+   "name": "\ud83e\udd21\u5171\u548c\u2503\u52a8\u6f2b\ud83e\udd21",
+   "type": 3,
+   "api": "csp_AnimeAiGongHeGuoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
   }
  ],
  "parses": [
@@ -2792,16 +2789,6 @@
    }
   },
   {
-   "name": "freejson",
-   "type": 0,
-   "url": "https://h5.freejson.xyz/player/?url="
-  },
-  {
-   "name": "8090",
-   "url": "https://www.8090g.cn/?url=",
-   "type": 0
-  },
-  {
    "name": "789",
    "type": 0,
    "url": "https://m.789bh.com/?url=",
@@ -2932,16 +2919,6 @@
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
     }
    }
-  },
-  {
-   "name": "\u591c\u5e55",
-   "type": 0,
-   "url": "https://yemu.xyz/?url=",
-   "ext": {
-    "header": {
-     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-    }
-   }
   }
  ],
  "flags": [
@@ -2957,31 +2934,24 @@
   "wasu",
   "bilibili",
   "\u4f18\u9177",
-  "\u4f18 \u9177",
   "\u4f18\u9177\u89c6\u9891",
   "\u817e\u8baf",
-  "\u817e \u8baf",
   "\u817e\u8baf\u89c6\u9891",
   "\u5947\u827a",
   "\u7231\u5947\u827a",
-  "\u7231 \u5947 \u827a",
   "m1905",
   "xigua",
   "leshi",
   "\u4e50\u89c6",
-  "\u4e50 \u89c6",
   "\u641c\u72d0",
-  "\u641c \u72d0",
   "\u641c\u72d0\u89c6\u9891",
   "\u8292\u679c",
   "imgo",
   "\u8292\u679cTV",
-  "\u8292 \u679c T V",
-  "\u54d4 \u54e9",
-  "\u54d4 \u54e9 \u54d4 \u54e9",
+  "\u54d4\u54e9",
+  "\u54d4\u54e9\u54d4\u54e9",
   "SPA",
   "YuMi-vip",
-  "PPTV",
   "ltnb",
   "rx",
   "SLYS4k",
