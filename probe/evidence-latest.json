@@ -1,10 +1,10 @@
 {
- "run_date": "2026-12-24",
+ "run_date": "2026-12-25",
  "counts": {
   "sites": 219,
   "parses": 20,
   "lives": 8,
-  "prev_sites": 218
+  "prev_sites": 219
  },
  "per_source": {
   "fm": 42,
@@ -24,9 +24,7 @@
   }
  },
  "in_out": {
-  "in": [
-   "🤡共和┃动漫🤡"
-  ],
+  "in": [],
   "out": []
  },
  "quality_claims_renamed": [
@@ -336,7 +334,11 @@
   "alive": 114,
   "uncertain": 3,
   "dead_confirmed": 3,
-  "removed": []
+  "removed": [
+   "影视·单仓｜ray（lhw828 收录）",
+   "影视·单仓｜dxawi（lhw828 收录）",
+   "影视·单仓｜游魂┃牛播一（lhw828 收录）"
+  ]
  },
  "zero_contrib_sources": [
   "k4",
