@@ -734,21 +734,6 @@
    "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
   },
   {
-   "key": "fm_\u513f\u7ae5",
-   "name": "\ud83d\udcda\u2503\u513f\u7ae5\u2503\u542f\u8499",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/api/drpy2.min.js",
-   "searchable": 0,
-   "quickSearch": 0,
-   "changeable": 0,
-   "style": {
-    "type": "rect",
-    "ratio": 1.597
-   },
-   "ext": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/js/\u5154\u5c0f\u8d1d.js",
-   "jar": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169"
-  },
-  {
    "key": "fm_csp_\u5c11\u513f",
    "name": "\ud83d\udcda\u2503\u5c11\u513f\u2503\u6559\u80b2",
    "type": 3,
