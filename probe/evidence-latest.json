@@ -1,5 +1,5 @@
 {
- "run_date": "2027-01-01",
+ "run_date": "2027-01-02",
  "counts": {
   "sites": 219,
   "parses": 21,
@@ -386,7 +386,12 @@
   "alive": 111,
   "uncertain": 2,
   "dead_confirmed": 4,
-  "removed": []
+  "removed": [
+   "影视·单仓｜真心（lhw828 收录）",
+   "影视·单仓｜PG⚪（lhw828 收录）",
+   "影视·单仓｜游魂┃PG（lhw828 收录）",
+   "影视·单仓｜游魂┃真心（lhw828 收录）"
+  ]
  },
  "zero_contrib_sources": [
   "k4",
